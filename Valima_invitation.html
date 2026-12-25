@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Valima Invitation — Syed Faizan Khan &amp; Diba Khan</title>
+  <meta name="description" content="Mr. &amp; Mrs. Rabbani Ullah Khan cordially invite you to the Valima of Syed Faizan Khan &amp; Diba Khan on Sunday, 31st January 2027 at Mahmood Khan Garden, Waghi Road, Nanded." />
+  <meta property="og:title" content="Valima Invitation — Syed Faizan Khan &amp; Diba Khan" />
+  <meta property="og:description" content="Sunday, 31st January 2027 • 7:30 PM Onwards • Mahmood Khan Garden, Waghi Road, Nanded" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ivory: #fdfaf5;
+      --cream: #f7efe5;
+      --blush: #f4dfe0;
+      --blush-deep: #d9a7ad;
+      --rose-muted: #b87c84;
+      --sage: #8da390;
+      --sage-deep: #536b57;
+      --sage-bg: #eef3ee;
+      --gold: #c59d5f;
+      --gold-light: #e7cfa0;
+      --gold-dark: #8e6b32;
+      --taupe: #5c4b43;
+      --ink: #382c26;
+      --midnight: #101b33;
+      --midnight-deep: #091022;
+      --midnight-accent: #1d2f57;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: #ece3d7;
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 20% 10%, rgba(244, 223, 224, 0.55), transparent 45%),
+        radial-gradient(circle at 80% 35%, rgba(141, 163, 144, 0.22), transparent 50%),
+        linear-gradient(180deg, #f3ebe0 0%, #ebe1d4 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body.locked {
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    /* Mobile-first Luxury Frame */
+    .invite-shell {
+      position: relative;
+      max-width: 480px;
+      margin: 0 auto;
+      background: var(--ivory);
+      box-shadow: 0 24px 80px rgba(32, 22, 16, 0.22);
+      overflow: hidden;
+      min-height: 100vh;
+    }
+
+    /* Ambient Petals & Sparkles Canvas */
+    #petalCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 40;
+    }
+
+    /* Floating Audio Control */
+    .audio-btn {
+      position: fixed;
+      top: 16px;
+      right: max(16px, calc(50% - 224px));
+      z-index: 90;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(197, 157, 95, 0.6);
+      background: rgba(253, 250, 245, 0.88);
+      backdrop-filter: blur(10px);
+      color: var(--gold-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(56, 44, 38, 0.14);
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+    .audio-btn:hover { transform: scale(1.06); }
+    .audio-btn.playing {
+      background: linear-gradient(135deg, #c59d5f, #e5cb9b);
+      color: #fff;
+      border-color: #fff;
+    }
+    .audio-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 15px;
+    }
+    .audio-bars span {
+      width: 2.5px;
+      background: currentColor;
+      border-radius: 2px;
+      height: 5px;
+      transition: height 0.2s ease;
+    }
+    .audio-btn.playing .audio-bars span:nth-child(1) { animation: eq 0.9s infinite ease-in-out; }
+    .audio-btn.playing .audio-bars span:nth-child(2) { animation: eq 0.7s infinite ease-in-out 0.15s; }
+    .audio-btn.playing .audio-bars span:nth-child(3) { animation: eq 1.05s infinite ease-in-out 0.3s; }
+    .audio-btn.playing .audio-bars span:nth-child(4) { animation: eq 0.8s infinite ease-in-out 0.45s; }
+    @keyframes eq {
+      0%, 100% { height: 4px; }
+      50% { height: 15px; }
+    }
+
+    /* ============================================================
+       1. 3D PEARL CURTAIN VEIL (OPENING OVERLAY)
+    ============================================================ */
+    .curtain-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1400px;
+      transition: opacity 1s ease 0.95s, visibility 1s ease 0.95s;
+    }
+    .curtain-overlay.opened {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .curtain-half {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50.5%;
+      background:
+        radial-gradient(circle at 50% 30%, rgba(255, 250, 244, 0.96), rgba(244, 224, 224, 0.95) 55%, rgba(227, 198, 198, 0.97) 100%);
+      box-shadow: inset 0 0 60px rgba(142, 107, 50, 0.18);
+      transition: transform 1.45s cubic-bezier(0.76, 0, 0.24, 1);
+      overflow: hidden;
+    }
+    .curtain-half::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.26) 0px,
+        rgba(255, 255, 255, 0.04) 18px,
+        rgba(184, 124, 132, 0.08) 36px,
+        rgba(255, 255, 255, 0.24) 54px
+      );
+    }
+    .curtain-left {
+      left: 0;
+      transform-origin: left center;
+      border-right: 1px solid rgba(197, 157, 95, 0.55);
+    }
+    .curtain-right {
+      right: 0;
+      transform-origin: right center;
+      border-left: 1px solid rgba(197, 157, 95, 0.55);
+    }
+    .curtain-overlay.opened .curtain-left {
+      transform: translateX(-102%) rotateY(22deg);
+    }
+    .curtain-overlay.opened .curtain-right {
+      transform: translateX(102%) rotateY(-22deg);
+    }
+
+    /* Cascading Pearl Strands inside Curtain */
+    .pearl-strands {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      justify-content: space-around;
+      pointer-events: none;
+      opacity: 0.9;
+    }
+    .pearl-strand {
+      width: 6px;
+      height: 100%;
+      background-image: radial-gradient(circle, #fffdf9 35%, #e8d9c5 65%, transparent 72%);
+      background-size: 6px 14px;
+      background-repeat: repeat-y;
+      filter: drop-shadow(0 2px 3px rgba(142, 107, 50, 0.18));
+      animation: pearlSway 5s ease-in-out infinite alternate;
+    }
+    .pearl-strand:nth-child(even) {
+      animation-duration: 6.2s;
+      animation-delay: -1.5s;
+      opacity: 0.72;
+    }
+    @keyframes pearlSway {
+      0% { transform: translateY(-6px) rotate(-0.6deg); }
+      100% { transform: translateY(6px) rotate(0.6deg); }
+    }
+
+    .curtain-center {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 36px 28px;
+      max-width: 340px;
+      width: 88%;
+      background: rgba(253, 250, 245, 0.92);
+      border: 1.5px solid rgba(197, 157, 95, 0.65);
+      border-radius: 220px 220px 24px 24px;
+      box-shadow:
+        0 20px 60px rgba(84, 54, 46, 0.22),
+        inset 0 0 0 6px rgba(253, 250, 245, 0.8),
+        inset 0 0 0 7px rgba(197, 157, 95, 0.35);
+      transition: transform 0.8s ease, opacity 0.65s ease;
+    }
+    .curtain-overlay.opened .curtain-center {
+      transform: scale(0.88) translateY(-18px);
+      opacity: 0;
+    }
+    .curtain-bismillah {
+      font-family: 'Amiri', serif;
+      font-size: 1.25rem;
+      color: var(--gold-dark);
+      margin-bottom: 10px;
+    }
+    .curtain-subtitle {
+      font-family: 'Cinzel', serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.34em;
+      color: var(--sage-deep);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .monogram-medallion {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #f5e2ba, #c89f5d 68%, #8f6b32 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(142, 107, 50, 0.36), inset 0 2px 6px rgba(255, 255, 255, 0.6);
+      position: relative;
+      animation: gentlePulse 3s ease-in-out infinite;
+    }
+    .monogram-medallion::after {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border-radius: 50%;
+      border: 1px dashed rgba(255, 251, 240, 0.78);
+    }
+    .monogram-letters {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.35rem;
+      color: #fffdf8;
+      text-shadow: 0 2px 6px rgba(84, 54, 24, 0.35);
+      letter-spacing: 2px;
+    }
+    @keyframes gentlePulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.04); }
+    }
+    .curtain-names {
+      font-family: 'Cinzel', serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: 0.12em;
+      line-height: 1.45;
+      margin-bottom: 6px;
+    }
+    .curtain-date {
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--taupe);
+      margin-bottom: 22px;
+    }
+    .open-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 30px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      background: linear-gradient(135deg, #b88c48 0%, #dfc28a 50%, #a67c3a 100%);
+      background-size: 200% auto;
+      color: #fffdf9;
+      font-family: 'Cinzel', serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(142, 107, 50, 0.35);
+      transition: all 0.35s ease;
+    }
+    .open-btn:hover {
+      background-position: right center;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px rgba(142, 107, 50, 0.45);
+    }
+
+    /* ============================================================
+       2. HERO SECTION (PASTEL WATERCOLOR & CHANDELIER)
+    ============================================================ */
+    .hero {
+      position: relative;
+      padding: 14px 20px 56px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(244, 215, 218, 0.65), transparent 46%),
+        radial-gradient(circle at 88% 22%, rgba(214, 227, 215, 0.55), transparent 45%),
+        radial-gradient(circle at 50% 65%, rgba(255, 248, 236, 0.9), rgba(249, 240, 231, 0.95) 75%),
+        var(--ivory);
+      overflow: hidden;
+    }
+
+    /* Delicate Watercolor Frame Border */
+    .hero-inner-frame {
+      position: relative;
+      border: 1px solid rgba(197, 157, 95, 0.45);
+      border-radius: 220px 220px 28px 28px;
+      padding: 108px 20px 38px;
+      background: rgba(255, 253, 249, 0.68);
+      backdrop-filter: blur(4px);
+      box-shadow:
+        inset 0 0 0 6px rgba(255, 253, 249, 0.75),
+        inset 0 0 0 7px rgba(197, 157, 95, 0.25),
+        0 18px 46px rgba(112, 84, 64, 0.08);
+    }
+
+    .top-floral-canopy {
+      position: absolute;
+      top: -6px;
+      left: 0;
+      right: 0;
+      width: 100%;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .chandelier-wrap {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 112px;
+      z-index: 4;
+      transform-origin: top center;
+      animation: chandelierSway 6s ease-in-out infinite alternate;
+    }
+    @keyframes chandelierSway {
+      0% { transform: translateX(-50%) rotate(-1.8deg); }
+      100% { transform: translateX(-50%) rotate(1.8deg); }
+    }
+
+    .bismillah-arabic {
+      font-family: 'Amiri', serif;
+      font-size: 1.65rem;
+      line-height: 1.7;
+      color: var(--gold-dark);
+      margin-bottom: 4px;
+      text-shadow: 0 1px 8px rgba(197, 157, 95, 0.22);
+    }
+    .valima-kicker {
+      font-family: 'Cinzel', serif;
+      font-size: 0.76rem;
+      letter-spacing: 0.34em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .valima-urdu {
+      font-family: 'Amiri', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+    .ornate-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin: 12px auto 16px;
+      width: 74%;
+    }
+    .ornate-divider::before,
+    .ornate-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+    .ornate-diamond {
+      width: 7px;
+      height: 7px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    .host-intro {
+      font-size: 1.03rem;
+      font-style: italic;
+      color: var(--taupe);
+      line-height: 1.5;
+    }
+    .host-names {
+      font-family: 'Cinzel', serif;
+      font-size: 1.06rem;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: 0.08em;
+      margin: 6px 0;
+    }
+    .invite-line {
+      font-size: 1.02rem;
+      color: var(--taupe);
+      line-height: 1.55;
+      max-width: 310px;
+      margin: 0 auto 20px;
+    }
+
+    /* Gold Foil Shimmer Couple Names */
+    .couple-block {
+      margin: 8px 0 18px;
+    }
+    .couple-name {
+      font-family: 'Cinzel', serif;
+      font-size: 1.62rem;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      line-height: 1.32;
+      background: linear-gradient(120deg, #8b662b 0%, #c89f5d 35%, #f0d7a3 50%, #b78c45 68%, #7d5b24 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldShimmer 5.5s linear infinite;
+    }
+    @keyframes goldShimmer {
+      0% { background-position: 0% center; }
+      100% { background-position: 220% center; }
+    }
+    .couple-amp {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.3rem;
+      color: var(--rose-muted);
+      line-height: 1;
+      margin: 4px 0;
+      display: block;
+    }
+
+    .blessing-line {
+      font-size: 0.98rem;
+      font-style: italic;
+      color: var(--sage-deep);
+      margin-bottom: 22px;
+    }
+
+    /* Watercolor Arch Floral Medallion */
+    .arch-illustration {
+      position: relative;
+      margin: 10px auto 6px;
+      max-width: 340px;
+    }
+    .arch-illustration svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 12px 24px rgba(142, 107, 50, 0.12));
+    }
+
+    .scroll-cue {
+      margin-top: 18px;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold-dark);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.64rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      opacity: 0.85;
+    }
+    .scroll-cue-line {
+      width: 1px;
+      height: 28px;
+      background: linear-gradient(180deg, var(--gold), transparent);
+      animation: scrollPulse 1.8s ease-in-out infinite;
+    }
+    @keyframes scrollPulse {
+      0%, 100% { transform: scaleY(0.6); opacity: 0.4; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+
+    /* ============================================================
+       3. SAGE-GREEN QUR'ANIC VERSE SECTION
+    ============================================================ */
+    .verse-section {
+      position: relative;
+      padding: 46px 24px;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(141, 163, 144, 0.25), transparent 50%),
+        linear-gradient(180deg, #f5f7f3 0%, #ebf1ea 100%);
+      text-align: center;
+      border-top: 1px solid rgba(141, 163, 144, 0.28);
+      border-bottom: 1px solid rgba(141, 163, 144, 0.28);
+    }
+    .verse-card {
+      position: relative;
+      padding: 32px 22px;
+      background: rgba(255, 255, 255, 0.78);
+      border: 1px solid rgba(141, 163, 144, 0.45);
+      border-radius: 22px;
+      box-shadow: 0 14px 36px rgba(83, 107, 87, 0.09);
+    }
+    .verse-arabic {
+      font-family: 'Amiri', serif;
+      font-size: 1.48rem;
+      line-height: 2;
+      color: var(--sage-deep);
+      margin-bottom: 14px;
+      direction: rtl;
+    }
+    .verse-translation {
+      font-size: 1.03rem;
+      font-style: italic;
+      line-height: 1.65;
+      color: var(--taupe);
+      margin-bottom: 10px;
+    }
+    .verse-ref {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+    }
+
+    /* ============================================================
+       4. SAVE THE DATE & THREE-HEART LIVE COUNTDOWN
+    ============================================================ */
+    .countdown-section {
+      padding: 52px 22px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 15% 80%, rgba(244, 223, 224, 0.55), transparent 48%),
+        var(--ivory);
+    }
+    .section-script {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.35rem;
+      color: var(--rose-muted);
+      line-height: 1.15;
+    }
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.3em;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      margin-top: 2px;
+      margin-bottom: 24px;
+    }
+
+    /* Three-Heart Date Banner */
+    .hearts-date-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .heart-badge {
+      position: relative;
+      width: 84px;
+      height: 84px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(145deg, #fffdf9, #f9eaea);
+      border: 1.5px solid rgba(197, 157, 95, 0.55);
+      border-radius: 50%;
+      box-shadow: 0 10px 24px rgba(184, 124, 132, 0.14);
+    }
+    .heart-badge.center-heart {
+      width: 98px;
+      height: 98px;
+      background: linear-gradient(145deg, #fffdf9, #f5e2c4);
+      border-color: var(--gold);
+      transform: translateY(-6px);
+    }
+    .heart-val {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+    .heart-badge.center-heart .heart-val {
+      font-size: 1.65rem;
+      color: var(--gold-dark);
+    }
+    .heart-lbl {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.58rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin-top: 3px;
+    }
+
+    /* Live Countdown Grid */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .cd-box {
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid rgba(197, 157, 95, 0.42);
+      border-radius: 16px;
+      padding: 14px 6px;
+      box-shadow: 0 8px 20px rgba(142, 107, 50, 0.08);
+    }
+    .cd-num {
+      font-family: 'Cinzel', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      line-height: 1.1;
+    }
+    .cd-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.58rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin-top: 5px;
+    }
+
+    .calendar-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: #fff;
+      color: var(--gold-dark);
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+    .calendar-btn:hover {
+      background: var(--gold);
+      color: #fff;
+    }
+
+    /* ============================================================
+       5. MIDNIGHT STARRY VALIMA VENUE SHOWCASE
+    ============================================================ */
+    .venue-section {
+      position: relative;
+      padding: 64px 22px 60px;
+      color: #f8f1e4;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 10%, rgba(44, 71, 128, 0.55), transparent 55%),
+        linear-gradient(180deg, #0d172e 0%, #142342 52%, #0a1124 100%);
+      overflow: hidden;
+    }
+
+    /* Twinkling Stars Layer */
+    .stars-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1.5px 1.5px at 14% 18%, #fff6dc, transparent),
+        radial-gradient(1.5px 1.5px at 82% 14%, #ffe9b8, transparent),
+        radial-gradient(2px 2px at 32% 32%, #ffffff, transparent),
+        radial-gradient(1.2px 1.2px at 68% 28%, #ffe9b8, transparent),
+        radial-gradient(1.8px 1.8px at 90% 42%, #ffffff, transparent),
+        radial-gradient(1.3px 1.3px at 10% 56%, #fff6dc, transparent),
+        radial-gradient(1.8px 1.8px at 48% 12%, #ffe9b8, transparent),
+        radial-gradient(1.5px 1.5px at 74% 72%, #ffffff, transparent),
+        radial-gradient(1.5px 1.5px at 22% 84%, #ffe9b8, transparent),
+        radial-gradient(2px 2px at 86% 86%, #fff6dc, transparent);
+      animation: twinkle 3.6s ease-in-out infinite alternate;
+    }
+    @keyframes twinkle {
+      0% { opacity: 0.45; }
+      100% { opacity: 1; }
+    }
+
+    .lantern-row {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin: -64px -6px 14px;
+      pointer-events: none;
+    }
+    .lantern-svg {
+      width: 58px;
+      transform-origin: top center;
+      animation: lanternSwing 4.8s ease-in-out infinite alternate;
+      filter: drop-shadow(0 6px 14px rgba(246, 204, 114, 0.45));
+    }
+    .lantern-svg.right {
+      animation-delay: -2.2s;
+    }
+    @keyframes lanternSwing {
+      0% { transform: rotate(-4deg); }
+      100% { transform: rotate(4deg); }
+    }
+
+    .venue-arch-card {
+      position: relative;
+      z-index: 2;
+      padding: 36px 22px 32px;
+      border-radius: 210px 210px 24px 24px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+      border: 1px solid rgba(231, 207, 160, 0.42);
+      backdrop-filter: blur(8px);
+      box-shadow:
+        0 24px 50px rgba(0, 0, 0, 0.35),
+        inset 0 0 0 6px rgba(231, 207, 160, 0.08);
+    }
+    .venue-tag {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.32em;
+      color: var(--gold-light);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .venue-heading {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.55rem;
+      color: #fff8ea;
+      margin-bottom: 18px;
+    }
+    .detail-pill {
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(231, 207, 160, 0.25);
+      margin-bottom: 14px;
+    }
+    .detail-pill-label {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 5px;
+    }
+    .detail-pill-main {
+      font-family: 'Cinzel', serif;
+      font-size: 1.06rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #fffdf9;
+    }
+    .detail-pill-sub {
+      font-size: 1rem;
+      color: #dcd3c4;
+      margin-top: 3px;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      margin-top: 10px;
+      padding: 13px 28px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #d7b16f, #f0d7a3, #c49852);
+      color: #161d2e;
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .map-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(231, 207, 160, 0.35);
+    }
+
+    /* ============================================================
+       6. INTERACTIVE 3D EMBOSSED FLORAL ENVELOPE
+    ============================================================ */
+    .envelope-section {
+      padding: 58px 22px 54px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 80% 15%, rgba(244, 223, 224, 0.6), transparent 45%),
+        radial-gradient(circle at 18% 85%, rgba(141, 163, 144, 0.25), transparent 45%),
+        var(--ivory);
+    }
+    .envelope-hint {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--taupe);
+      margin-bottom: 24px;
+    }
+
+    .envelope-stage {
+      position: relative;
+      width: 310px;
+      height: 224px;
+      margin: 0 auto 24px;
+      cursor: pointer;
+      perspective: 1100px;
+    }
+    .env-back {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(145deg, #f3e4d7, #e6d1be);
+      border-radius: 14px;
+      border: 1px solid rgba(197, 157, 95, 0.55);
+      box-shadow: 0 18px 38px rgba(84, 54, 46, 0.16);
+    }
+    .env-letter {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 12px;
+      height: 196px;
+      background: #fffdf9;
+      border: 1px solid rgba(197, 157, 95, 0.55);
+      border-radius: 10px;
+      padding: 18px 16px;
+      box-shadow: 0 8px 22px rgba(84, 54, 46, 0.12);
+      transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .envelope-stage.open .env-letter {
+      transform: translateY(-98px);
+      z-index: 6;
+      box-shadow: 0 18px 40px rgba(84, 54, 46, 0.22);
+    }
+    .env-letter-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.65rem;
+      color: var(--gold-dark);
+      margin-bottom: 6px;
+    }
+    .env-letter-body {
+      font-size: 0.92rem;
+      line-height: 1.5;
+      color: var(--taupe);
+      margin-bottom: 8px;
+    }
+    .env-letter-sign {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+    }
+
+    .env-pocket {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+      overflow: hidden;
+      border-radius: 14px;
+    }
+    .env-pocket::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(33deg, #f8ede3 50%, transparent 50.5%),
+        linear-gradient(147deg, #f3e2d4 50%, transparent 50.5%);
+      border-bottom: 2px solid rgba(197, 157, 95, 0.35);
+    }
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 118px;
+      z-index: 5;
+      transform-origin: top center;
+      transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .env-flap::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, #eed8c7, #f7eae0);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      border-top: 1px solid rgba(197, 157, 95, 0.55);
+    }
+    .envelope-stage.open .env-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+    .wax-seal {
+      position: absolute;
+      top: 94px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #f0d297, #c2954e 68%, #88632a 100%);
+      box-shadow: 0 6px 16px rgba(102, 68, 22, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 7;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .wax-seal span {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.25rem;
+      color: #fffdf8;
+    }
+    .envelope-stage.open .wax-seal {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.6);
+    }
+
+    /* ============================================================
+       7. FOOTER & BUILT-IN SHARE BAR (NO RSVP)
+    ============================================================ */
+    .footer-section {
+      padding: 40px 24px 48px;
+      text-align: center;
+      background: linear-gradient(180deg, #f7efe5 0%, #efe2d4 100%);
+      border-top: 1px solid rgba(197, 157, 95, 0.35);
+    }
+    .compliments-label {
+      font-size: 0.96rem;
+      font-style: italic;
+      color: var(--taupe);
+      margin-bottom: 4px;
+    }
+    .compliments-family {
+      font-family: 'Cinzel', serif;
+      font-size: 1rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      margin-bottom: 24px;
+    }
+
+    .share-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(197, 157, 95, 0.65);
+      background: linear-gradient(135deg, #c2954e, #dfbe82);
+      color: #fffdf9;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(142, 107, 50, 0.22);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    .share-btn.secondary {
+      background: #fffdf9;
+      color: var(--gold-dark);
+    }
+    .share-btn:hover { transform: translateY(-2px); }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: rgba(16, 27, 51, 0.94);
+      color: #fffdf9;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      z-index: 120;
+      opacity: 0;
+      transition: all 0.35s ease;
+      pointer-events: none;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.85s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="locked">
+  <canvas id="petalCanvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Chime Toggle -->
+  <button id="audioToggle" class="audio-btn" aria-label="Toggle ambient chimes" title="Toggle Ambient Chimes">
+    <div class="audio-bars">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </button>
+
+  <!-- 1. 3D PEARL CURTAIN VEIL -->
+  <div id="curtainOverlay" class="curtain-overlay" role="dialog" aria-label="Open Valima Invitation">
+    <div class="curtain-half curtain-left">
+      <div class="pearl-strands">
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+      </div>
+    </div>
+    <div class="curtain-half curtain-right">
+      <div class="pearl-strands">
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+        <div class="pearl-strand"></div>
+      </div>
+    </div>
+
+    <div class="curtain-center">
+      <div class="curtain-bismillah">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+      <div class="curtain-subtitle">Valima Invitation</div>
+      <div class="monogram-medallion">
+        <span class="monogram-letters">F&amp;D</span>
+      </div>
+      <div class="curtain-names">SYED FAIZAN KHAN<br />&amp; DIBA KHAN</div>
+      <div class="curtain-date">Sunday, 31st January 2027</div>
+      <button id="openInviteBtn" class="open-btn" type="button">
+        <span>Open Invitation</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M13 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- MAIN INVITATION SHELL -->
+  <main class="invite-shell">
+
+    <!-- 2. WATERCOLOR FLORAL HERO -->
+    <section class="hero">
+      <!-- Top Wisteria & Sage Canopy SVG -->
+      <svg class="top-floral-canopy" viewBox="0 0 480 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="sageGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#8da390" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#536b57" stop-opacity="0.7" />
+          </linearGradient>
+          <radialGradient id="roseGrad" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff8f8" />
+            <stop offset="65%" stop-color="#f2cfd3" />
+            <stop offset="100%" stop-color="#d8a2a9" />
+          </radialGradient>
+        </defs>
+        <!-- Left & Right Draped Foliage -->
+        <path d="M-10 0 C55 25, 110 22, 170 4 C135 45, 78 72, 10 112 Z" fill="url(#sageGrad)" opacity="0.52" />
+        <path d="M490 0 C425 25, 370 22, 310 4 C345 45, 402 72, 470 112 Z" fill="url(#sageGrad)" opacity="0.52" />
+        <!-- Cascading White Wisteria Clusters -->
+        <g fill="#fffdf9" opacity="0.92">
+          <ellipse cx="42" cy="54" rx="7" ry="11" />
+          <ellipse cx="38" cy="72" rx="6" ry="9" />
+          <ellipse cx="44" cy="88" rx="5" ry="8" />
+          <ellipse cx="40" cy="102" rx="4" ry="6" />
+          <ellipse cx="102" cy="34" rx="6" ry="10" />
+          <ellipse cx="98" cy="50" rx="5" ry="8" />
+          <ellipse cx="103" cy="64" rx="4" ry="6" />
+          <ellipse cx="438" cy="54" rx="7" ry="11" />
+          <ellipse cx="442" cy="72" rx="6" ry="9" />
+          <ellipse cx="436" cy="88" rx="5" ry="8" />
+          <ellipse cx="440" cy="102" rx="4" ry="6" />
+          <ellipse cx="378" cy="34" rx="6" ry="10" />
+          <ellipse cx="382" cy="50" rx="5" ry="8" />
+          <ellipse cx="377" cy="64" rx="4" ry="6" />
+        </g>
+        <!-- Soft Blush Roses -->
+        <circle cx="24" cy="24" r="18" fill="url(#roseGrad)" />
+        <circle cx="66" cy="18" r="14" fill="url(#roseGrad)" opacity="0.9" />
+        <circle cx="456" cy="24" r="18" fill="url(#roseGrad)" />
+        <circle cx="414" cy="18" r="14" fill="url(#roseGrad)" opacity="0.9" />
+        <!-- Fairy Light Arc -->
+        <path d="M0 44 Q120 92 240 42 Q360 92 480 44" stroke="#d8b578" stroke-width="1" stroke-dasharray="3 5" opacity="0.6" />
+        <g fill="#ffe8b0">
+          <circle cx="64" cy="63" r="3" />
+          <circle cx="122" cy="68" r="2.6" />
+          <circle cx="182" cy="56" r="2.5" />
+          <circle cx="298" cy="56" r="2.5" />
+          <circle cx="358" cy="68" r="2.6" />
+          <circle cx="416" cy="63" r="3" />
+        </g>
+      </svg>
+
+      <!-- Swaying Golden Chandelier -->
+      <div class="chandelier-wrap" aria-hidden="true">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="60" y1="0" x2="60" y2="34" stroke="#c59d5f" stroke-width="2" />
+          <circle cx="60" cy="38" r="5" fill="#e5c78f" stroke="#9e783a" stroke-width="1.2" />
+          <path d="M60 43 C32 45, 22 66, 22 76" stroke="#c59d5f" stroke-width="1.8" fill="none" />
+          <path d="M60 43 C88 45, 98 66, 98 76" stroke="#c59d5f" stroke-width="1.8" fill="none" />
+          <path d="M60 43 C44 52, 42 70, 42 82" stroke="#c59d5f" stroke-width="1.5" fill="none" />
+          <path d="M60 43 C76 52, 78 70, 78 82" stroke="#c59d5f" stroke-width="1.5" fill="none" />
+          <path d="M22 76 Q60 104 98 76" stroke="#d7b67b" stroke-width="1" stroke-dasharray="2 3" fill="none" />
+          <!-- Candle Flames -->
+          <ellipse cx="22" cy="68" rx="3.2" ry="6" fill="#ffdf94" />
+          <ellipse cx="42" cy="74" rx="3" ry="5.5" fill="#ffdf94" />
+          <ellipse cx="60" cy="70" rx="3.4" ry="6.5" fill="#ffe7ad" />
+          <ellipse cx="78" cy="74" rx="3" ry="5.5" fill="#ffdf94" />
+          <ellipse cx="98" cy="68" rx="3.2" ry="6" fill="#ffdf94" />
+          <!-- Crystal Drops -->
+          <path d="M60 88 L56 98 L60 106 L64 98 Z" fill="#fff7e2" stroke="#c59d5f" stroke-width="0.8" />
+        </svg>
+      </div>
+
+      <div class="hero-inner-frame">
+        <div class="bismillah-arabic">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+        <div class="valima-kicker">Valima Invitation</div>
+        <div class="valima-urdu">ولیمہ</div>
+
+        <div class="ornate-divider"><span class="ornate-diamond"></span></div>
+
+        <p class="host-intro">Together with their families,</p>
+        <p class="host-names">Mr. &amp; Mrs. Rabbani Ullah Khan</p>
+        <p class="invite-line">request the honour of your presence at the Valima of their beloved son</p>
+
+        <div class="couple-block">
+          <h1 class="couple-name">SYED FAIZAN KHAN</h1>
+          <span class="couple-amp">&amp;</span>
+          <h1 class="couple-name">DIBA KHAN</h1>
+        </div>
+
+        <p class="blessing-line">With the blessings of Almighty Allah &amp; our elders</p>
+
+        <!-- Blooming Mughal Arch SVG Artwork -->
+        <div class="arch-illustration" aria-hidden="true">
+          <svg viewBox="0 0 360 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="archGold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e9d2a2" />
+                <stop offset="50%" stop-color="#c49852" />
+                <stop offset="100%" stop-color="#966f32" />
+              </linearGradient>
+              <linearGradient id="archBg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fff8f5" />
+                <stop offset="100%" stop-color="#f6e7e3" />
+              </linearGradient>
+            </defs>
+            <!-- Outer Mughal Arch -->
+            <path d="M40 182 V95 C40 48 110 38 180 12 C250 38 320 48 320 95 V182 Z" fill="url(#archBg)" stroke="url(#archGold)" stroke-width="2" />
+            <path d="M56 182 V100 C56 58 118 48 180 26 C242 48 304 58 304 100 V182" stroke="url(#archGold)" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+            <!-- Hanging Pearl Garlands -->
+            <path d="M72 78 Q126 112 180 86 Q234 112 288 78" stroke="#fffdf9" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round" />
+            <!-- Floral Clusters on Arch -->
+            <g opacity="0.9">
+              <circle cx="84" cy="56" r="14" fill="#f2cfd3" />
+              <circle cx="104" cy="46" r="10" fill="#fffdf9" />
+              <circle cx="68" cy="70" r="9" fill="#d9a7ad" />
+              <circle cx="276" cy="56" r="14" fill="#f2cfd3" />
+              <circle cx="256" cy="46" r="10" fill="#fffdf9" />
+              <circle cx="292" cy="70" r="9" fill="#d9a7ad" />
+            </g>
+            <!-- Elegant Minimalist Monogram inside Arch -->
+            <circle cx="180" cy="112" r="42" fill="#fffdf9" stroke="url(#archGold)" stroke-width="1.4" />
+            <circle cx="180" cy="112" r="36" stroke="url(#archGold)" stroke-width="0.7" stroke-dasharray="2 3" />
+            <text x="180" y="122" text-anchor="middle" font-family="Great Vibes, cursive" font-size="34" fill="#9a7234">F &amp; D</text>
+            <text x="180" y="168" text-anchor="middle" font-family="Cinzel, serif" font-size="10.5" letter-spacing="3.5" fill="#7c5d37">31 · 01 · 2027</text>
+          </svg>
+        </div>
+
+        <div class="scroll-cue">
+          <span>Scroll Down</span>
+          <div class="scroll-cue-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SAGE-GREEN QUR'ANIC VERSE -->
+    <section class="verse-section reveal">
+      <div class="verse-card">
+        <div class="verse-arabic">
+          وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+        </div>
+        <p class="verse-translation">
+          “And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.”
+        </p>
+        <div class="verse-ref">Surah Ar-Rum • 30:21</div>
+      </div>
+    </section>
+
+    <!-- 4. SAVE THE DATE & LIVE COUNTDOWN -->
+    <section class="countdown-section reveal">
+      <div class="section-script">Save the Date</div>
+      <div class="section-title">Counting Down to the Celebration</div>
+
+      <div class="hearts-date-row">
+        <div class="heart-badge">
+          <div class="heart-val">SUN</div>
+          <div class="heart-lbl">Day</div>
+        </div>
+        <div class="heart-badge center-heart">
+          <div class="heart-val">31</div>
+          <div class="heart-lbl">January</div>
+        </div>
+        <div class="heart-badge">
+          <div class="heart-val">2027</div>
+          <div class="heart-lbl">Year</div>
+        </div>
+      </div>
+
+      <div class="countdown-grid" aria-live="polite">
+        <div class="cd-box">
+          <div id="cdDays" class="cd-num">--</div>
+          <div class="cd-label">Days</div>
+        </div>
+        <div class="cd-box">
+          <div id="cdHours" class="cd-num">--</div>
+          <div class="cd-label">Hours</div>
+        </div>
+        <div class="cd-box">
+          <div id="cdMins" class="cd-num">--</div>
+          <div class="cd-label">Mins</div>
+        </div>
+        <div class="cd-box">
+          <div id="cdSecs" class="cd-num">--</div>
+          <div class="cd-label">Secs</div>
+        </div>
+      </div>
+
+      <button id="addToCalBtn" class="calendar-btn" type="button">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <rect x="3" y="4" width="18" height="18" rx="2" />
+          <line x1="16" y1="2" x2="16" y2="6" />
+          <line x1="8" y1="2" x2="8" y2="6" />
+          <line x1="3" y1="10" x2="21" y2="10" />
+        </svg>
+        <span>Add to Calendar</span>
+      </button>
+    </section>
+
+    <!-- 5. MIDNIGHT STARRY VALIMA VENUE SHOWCASE -->
+    <section class="venue-section reveal">
+      <div class="stars-layer" aria-hidden="true"></div>
+
+      <div class="lantern-row" aria-hidden="true">
+        <svg class="lantern-svg" viewBox="0 0 64 118" fill="none">
+          <line x1="32" y1="0" x2="32" y2="34" stroke="#e7cfa0" stroke-width="1.6" />
+          <path d="M22 38 Q32 26 42 38 Z" fill="#c59d5f" />
+          <rect x="18" y="38" width="28" height="44" rx="6" fill="rgba(255,223,140,0.22)" stroke="#e7cfa0" stroke-width="1.5" />
+          <ellipse cx="32" cy="60" rx="8" ry="13" fill="#ffe194" opacity="0.88" />
+          <path d="M20 82 L32 96 L44 82 Z" fill="#c59d5f" />
+        </svg>
+        <svg class="lantern-svg right" viewBox="0 0 64 118" fill="none">
+          <line x1="32" y1="0" x2="32" y2="42" stroke="#e7cfa0" stroke-width="1.6" />
+          <path d="M22 46 Q32 34 42 46 Z" fill="#c59d5f" />
+          <rect x="18" y="46" width="28" height="44" rx="6" fill="rgba(255,223,140,0.22)" stroke="#e7cfa0" stroke-width="1.5" />
+          <ellipse cx="32" cy="68" rx="8" ry="13" fill="#ffe194" opacity="0.88" />
+          <path d="M20 90 L32 104 L44 90 Z" fill="#c59d5f" />
+        </svg>
+      </div>
+
+      <div class="venue-arch-card">
+        <div class="venue-tag">The Celebration</div>
+        <div class="venue-heading">Valima Reception</div>
+
+        <div class="detail-pill">
+          <div class="detail-pill-label">Date &amp; Time</div>
+          <div class="detail-pill-main">SUNDAY, 31ST JANUARY 2027</div>
+          <div class="detail-pill-sub">7:30 PM Onwards</div>
+        </div>
+
+        <div class="detail-pill">
+          <div class="detail-pill-label">Venue</div>
+          <div class="detail-pill-main">MAHMOOD KHAN GARDEN</div>
+          <div class="detail-pill-sub">Waghi Road, Nanded</div>
+        </div>
+
+        <a
+          class="map-btn"
+          href="https://www.google.com/maps/search/?api=1&query=Mahmood+Khan+Garden+Waghi+Road+Nanded"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span>View Location</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 6. INTERACTIVE 3D EMBOSSED ENVELOPE -->
+    <section class="envelope-section reveal">
+      <div class="section-script">A Warm Note</div>
+      <div class="section-title">From Our Family to Yours</div>
+      <p class="envelope-hint" id="envelopeHint">Tap the wax seal to open</p>
+
+      <div id="envelopeStage" class="envelope-stage" role="button" tabindex="0" aria-label="Open family note envelope">
+        <div class="env-back"></div>
+        <div class="env-letter">
+          <div class="env-letter-title">Your Presence is Our Blessing</div>
+          <p class="env-letter-body">
+            We warmly invite you and your family to grace this joyous evening with your presence, duas, and blessings as we celebrate the Valima of Syed Faizan Khan &amp; Diba Khan.
+          </p>
+          <div class="env-letter-sign">— Mr. &amp; Mrs. Rabbani Ullah Khan</div>
+        </div>
+        <div class="env-pocket"></div>
+        <div class="env-flap"></div>
+        <div class="wax-seal"><span>F&amp;D</span></div>
+      </div>
+    </section>
+
+    <!-- 7. FOOTER & SHARE BAR (NO RSVP) -->
+    <footer class="footer-section reveal">
+      <p class="compliments-label">With Best Compliments from</p>
+      <p class="compliments-family">The Khan Family &amp; Relatives</p>
+
+      <div class="share-actions">
+        <button id="shareNativeBtn" class="share-btn" type="button">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="18" cy="5" r="3" />
+            <circle cx="6" cy="12" r="3" />
+            <circle cx="18" cy="19" r="3" />
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+          </svg>
+          <span>Share Invitation</span>
+        </button>
+
+        <button id="whatsappBtn" class="share-btn secondary" type="button">
+          <span>WhatsApp</span>
+        </button>
+
+        <button id="copyLinkBtn" class="share-btn secondary" type="button">
+          <span>Copy Link</span>
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const curtain = document.getElementById('curtainOverlay');
+      const openBtn = document.getElementById('openInviteBtn');
+      const audioBtn = document.getElementById('audioToggle');
+      const envelope = document.getElementById('envelopeStage');
+      const envelopeHint = document.getElementById('envelopeHint');
+      const toast = document.getElementById('toast');
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove('show'), 2600);
+      }
+
+      // ------------------------------------------------------------
+      // 1. Ambient Gentle Chimes (Web Audio API — zero external MP3)
+      // ------------------------------------------------------------
+      let audioCtx = null;
+      let chimeTimer = null;
+      let isPlaying = false;
+      const notes = [523.25, 659.25, 783.99, 987.77, 1046.5, 783.99, 659.25, 587.33];
+      let noteIdx = 0;
+
+      function playChimeNote() {
+        if (!audioCtx || !isPlaying) return;
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(notes[noteIdx % notes.length], now);
+        noteIdx++;
+
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.045, now + 0.08);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 2.4);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + 2.5);
+      }
+
+      function startAudio() {
+        try {
+          if (!audioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            audioCtx = new Ctx();
+          }
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          isPlaying = true;
+          audioBtn.classList.add('playing');
+          playChimeNote();
+          clearInterval(chimeTimer);
+          chimeTimer = setInterval(playChimeNote, 2200);
+        } catch (e) {}
+      }
+
+      function stopAudio() {
+        isPlaying = false;
+        audioBtn.classList.remove('playing');
+        clearInterval(chimeTimer);
+      }
+
+      audioBtn.addEventListener('click', () => {
+        if (isPlaying) stopAudio();
+        else startAudio();
+      });
+
+      // Open Pearl Curtain
+      openBtn.addEventListener('click', () => {
+        curtain.classList.add('opened');
+        document.body.classList.remove('locked');
+        startAudio();
+      });
+
+      // ------------------------------------------------------------
+      // 2. Floating Rose Petals & Golden Sparkles Canvas
+      // ------------------------------------------------------------
+      const canvas = document.getElementById('petalCanvas');
+      const ctx = canvas.getContext('2d');
+      let W = 0, H = 0;
+
+      function resize() {
+        W = canvas.width = window.innerWidth;
+        H = canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resize);
+      resize();
+
+      const petals = Array.from({ length: 22 }, () => ({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 4 + Math.random() * 6,
+        vx: -0.35 + Math.random() * 0.7,
+        vy: 0.45 + Math.random() * 0.85,
+        rot: Math.random() * Math.PI * 2,
+        vrot: -0.02 + Math.random() * 0.04,
+        alpha: 0.3 + Math.random() * 0.45,
+        hue: Math.random() > 0.35 ? '#e8b7be' : '#f4d9a6'
+      }));
+
+      function drawPetals() {
+        ctx.clearRect(0, 0, W, H);
+        for (const p of petals) {
+          p.x += p.vx + Math.sin(p.y * 0.012) * 0.35;
+          p.y += p.vy;
+          p.rot += p.vrot;
+          if (p.y > H + 20) { p.y = -20; p.x = Math.random() * W; }
+          if (p.x > W + 20) p.x = -20;
+          if (p.x < -20) p.x = W + 20;
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot);
+          ctx.globalAlpha = p.alpha;
+          ctx.fillStyle = p.hue;
+          ctx.beginPath();
+          ctx.ellipse(0, 0, p.r, p.r * 0.58, 0, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+        requestAnimationFrame(drawPetals);
+      }
+      drawPetals();
+
+      // ------------------------------------------------------------
+      // 3. Live Countdown to Sunday, 31 Jan 2027, 7:30 PM IST
+      // ------------------------------------------------------------
+      const targetTime = new Date('2027-01-31T19:30:00+05:30').getTime();
+      const elD = document.getElementById('cdDays');
+      const elH = document.getElementById('cdHours');
+      const elM = document.getElementById('cdMins');
+      const elS = document.getElementById('cdSecs');
+
+      function updateCountdown() {
+        const diff = Math.max(0, targetTime - Date.now());
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const m = Math.floor((diff / (1000 * 60)) % 60);
+        const s = Math.floor((diff / 1000) % 60);
+        elD.textContent = String(d).padStart(2, '0');
+        elH.textContent = String(h).padStart(2, '0');
+        elM.textContent = String(m).padStart(2, '0');
+        elS.textContent = String(s).padStart(2, '0');
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // ------------------------------------------------------------
+      // 4. Add to Calendar (.ics download)
+      // ------------------------------------------------------------
+      document.getElementById('addToCalBtn').addEventListener('click', () => {
+        const ics = [
+          'BEGIN:VCALENDAR',
+          'VERSION:2.0',
+          'PRODID:-//Valima Invitation//EN',
+          'BEGIN:VEVENT',
+          'DTSTART:20270131T140000Z',
+          'DTEND:20270131T173000Z',
+          'SUMMARY:Valima of Syed Faizan Khan & Diba Khan',
+          'DESCRIPTION:Mr. & Mrs. Rabbani Ullah Khan request the honour of your presence at the Valima of Syed Faizan Khan & Diba Khan.',
+          'LOCATION:Mahmood Khan Garden, Waghi Road, Nanded',
+          'END:VEVENT',
+          'END:VCALENDAR'
+        ].join('\r\n');
+        const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Valima_Syed_Faizan_Khan_Diba_Khan.ics';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast('Calendar reminder downloaded');
+      });
+
+      // ------------------------------------------------------------
+      // 5. Interactive 3D Envelope
+      // ------------------------------------------------------------
+      function toggleEnvelope() {
+        const opened = envelope.classList.toggle('open');
+        envelopeHint.textContent = opened ? 'Tap again to close' : 'Tap the wax seal to open';
+      }
+      envelope.addEventListener('click', toggleEnvelope);
+      envelope.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          toggleEnvelope();
+        }
+      });
+
+      // ------------------------------------------------------------
+      // 6. Share Actions
+      // ------------------------------------------------------------
+      const shareText =
+        '✨ Valima Invitation ✨\n' +
+        'Mr. & Mrs. Rabbani Ullah Khan cordially invite you to the Valima of\n' +
+        'Syed Faizan Khan & Diba Khan\n\n' +
+        '📅 Sunday, 31st January 2027 • 7:30 PM Onwards\n' +
+        '📍 Mahmood Khan Garden, Waghi Road, Nanded';
+
+      function getShareUrl() {
+        return window.location.href.startsWith('http') ? window.location.href : '';
+      }
+
+      document.getElementById('shareNativeBtn').addEventListener('click', async () => {
+        const url = getShareUrl();
+        if (navigator.share) {
+          try {
+            await navigator.share({
+              title: 'Valima Invitation — Syed Faizan Khan & Diba Khan',
+              text: shareText,
+              url: url || undefined
+            });
+            return;
+          } catch (e) {}
+        }
+        const full = url ? `${shareText}\n\n${url}` : shareText;
+        navigator.clipboard?.writeText(full);
+        showToast('Invitation text copied to clipboard');
+      });
+
+      document.getElementById('whatsappBtn').addEventListener('click', () => {
+        const url = getShareUrl();
+        const full = url ? `${shareText}\n\n${url}` : shareText;
+        window.open(`https://wa.me/?text=${encodeURIComponent(full)}`, '_blank', 'noopener');
+      });
+
+      document.getElementById('copyLinkBtn').addEventListener('click', () => {
+        const url = getShareUrl();
+        if (url) {
+          navigator.clipboard?.writeText(url);
+          showToast('Invitation link copied!');
+        } else {
+          navigator.clipboard?.writeText(shareText);
+          showToast('Host this HTML file to copy a live URL — text copied');
+        }
+      });
+
+      // ------------------------------------------------------------
+      // 7. Scroll Reveal Observer
+      // ------------------------------------------------------------
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              io.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.14 }
+      );
+      document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+    })();
+  </script>
+</body>
+</html>
